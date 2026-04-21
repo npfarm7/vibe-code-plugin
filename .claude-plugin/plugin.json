@@ -1,0 +1,21 @@
+{
+  "name": "vibe-code",
+  "version": "0.1.0",
+  "description": "Vibe-code any website from Cowork. Register projects once (GitHub repo, hosting account, database), then edit and deploy them end-to-end via plain English.",
+  "author": {
+    "name": "Nathan Poole",
+    "email": "nate@fabrhana.com"
+  },
+  "homepage": "https://github.com/npfarm7/vibe-code-plugin",
+  "repository": "https://github.com/npfarm7/vibe-code-plugin",
+  "license": "MIT",
+  "keywords": [
+    "vibe-coding",
+    "deployment",
+    "vercel",
+    "cloudflare-pages",
+    "supabase",
+    "github",
+    "multi-tenant"
+  ]
+}
